@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.parkkenzo69.amarchat",
+        "sha256_cert_fingerprints": ["F3:25:D3:23:E3:2B:40:FD:C4:26:0F:78:B8:94:E2:DB:D9:95:CF:54:8E:58:BA:F4:83:E1:61:EC:61:80:2A:77"]
+      }
+    }]
